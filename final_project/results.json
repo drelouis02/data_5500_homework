@@ -1,1 +1,14 @@
-{}
+{
+    "total_earthquakes": 514,
+    "min_magnitude": 4.5,
+    "max_magnitude": 7.4,
+    "avg_magnitude": 4.871770428015565,
+    "max_depth": 652.232,
+    "min_depth": 5.0,
+    "magnitude_distribution": {
+        "4.0-4.9": 347,
+        "5.0-5.9": 155,
+        "6.0-6.9": 11,
+        "7.0+": 1
+    }
+}
